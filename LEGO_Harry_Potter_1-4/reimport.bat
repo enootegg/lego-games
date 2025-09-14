@@ -1,0 +1,1 @@
+Y:\LEGO\quickbms_4gb_files.exe -G -w -r -r -Y "Y:\LEGO\bms\ttgames.bms" "X:\SteamLibrary\steamapps\common\LEGO Harry Potter\GAME.DAT" "Y:\ALL_LEGO_GAMES\LEGO_Harry_Potter_1-4\reimport"
